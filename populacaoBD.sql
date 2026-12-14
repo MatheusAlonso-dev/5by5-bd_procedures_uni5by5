@@ -2,6 +2,8 @@
 USE Matheus_Alonso_04_Biblioteca;
 GO
 
+--script feito por IA apenas para popular as tabelas 
+
 -- ==========================================
 -- 1. CADASTRAR AUTORES
 -- ==========================================
